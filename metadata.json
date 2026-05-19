@@ -1,0 +1,6 @@
+{
+  "name": "Katerere Logistics",
+  "description": "Professional transport and logistics solutions for freight and cargo movement across Zimbabwe. Reliable, efficient, and corporate-grade service based in Msasa, Harare.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
